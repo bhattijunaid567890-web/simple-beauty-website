@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marukh's Beauty Products - Gujranwala</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: #fff0f6;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #d63384;
+            color: #fff;
+            padding: 30px 0 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px #d6338440;
+            padding: 40px 30px;
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .profile img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #d63384;
+            margin-right: 30px;
+        }
+        .profile-info {
+            font-size: 1.2em;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+        .product-card {
+            background: #fff0f6;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #d6338420;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.03);
+        }
+        .product-card img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .product-card h3 {
+            margin: 10px 0 5px 0;
+            color: #d63384;
+        }
+        .product-card p {
+            color: #444;
+            font-size: 0.98em;
+        }
+        .product-card .price {
+            color: #b5179e;
+            font-weight: bold;
+            margin-top: 8px;
+            font-size: 1.1em;
+        }
+        footer {
+            text-align: center;
+            color: #888;
+            margin: 40px 0 10px 0;
+            font-size: 1em;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 15px; }
+            .profile { flex-direction: column; align-items: flex-start; }
+            .profile img { margin-bottom: 15px; margin-right: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Marukh's Beauty Products</h1>
+        <p>Best Beauty Picks from Gujranwala</p>
+    </header>
+    <div class="container">
+        <div class="profile">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Marukh's Profile Picture">
+            <div class="profile-info">
+                <strong>Name:</strong> Marukh<br>
+                <strong>Location:</strong> Gujranwala<br>
+                <strong>Passion:</strong> Bringing you the best in beauty and skincare!
+            </div>
+        </div>
+        <h2 style="color:#d63384;">Featured Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Lipstick">
+                <h3>Velvet Matte Lipstick</h3>
+                <p>Long-lasting, hydrating, and available in 12 stunning shades.</p>
+                <div class="price">Rs. 1,200</div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Face Cream">
+                <h3>Glow Face Cream</h3>
+                <p>Brighten and moisturize your skin with natural ingredients.</p>
+                <div class="price">Rs. 1,800</div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Mascara">
+                <h3>Volume Mascara</h3>
+                <p>Get fuller, longer lashes with our smudge-proof formula.</p>
+                <div class="price">Rs. 950</div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="Perfume">
+                <h3>Rose Essence Perfume</h3>
+                <p>Elegant floral fragrance for every occasion.</p>
+                <div class="price">Rs. 2,500</div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 Marukh | Beauty Products | Gujranwala
+    </footer>
+</body>
+</html>
